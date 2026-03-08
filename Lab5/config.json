@@ -1,0 +1,7 @@
+{
+    "hidden_layers": [64, 32],
+    "activation": "relu",
+    "max_iter": 1000,
+    "learning_rate_init": 0.001,
+    "random_state": 42
+}
